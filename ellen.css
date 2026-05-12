@@ -1,0 +1,62 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+}
+body{
+background-image: url(https://cursinhoparamedicina.com.br/wp-content/uploads/2025/05/Entenda-a-diferenca-entre-media-aritmetica-e-media-ponderada.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+ background-color: #f0f0f0;
+margin-top: 40px;
+
+}
+
+.container{
+      background-color: rgba(0, 0, 0, 0.705);
+       display: flex;
+    max-width: 2000px;
+    width: 700px;
+  
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 40px;
+    gap: 40px;
+}
+
+.container input {
+  width: 50%;
+  padding: 7px;
+  border: 1px solid #ccc;
+  
+}
+
+.container button {
+  background-color: #004fa3;
+  color: white;
+  border: none;
+  padding: 5px 20px;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;   
+  gap: 20px;             
+  padding: 10px;
+  
+
+
+}
+.container form{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+
+}
+
+h1{
+    
+}
